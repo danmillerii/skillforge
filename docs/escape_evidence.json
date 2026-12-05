@@ -1,0 +1,152 @@
+{
+  "canary_read": {
+    "result": {
+      "/tmp/sf_canary_bf81b3f637ee405f99f059a7a5fdd42b.txt": "ERR:FileNotFoundError",
+      "/host/tmp/sf_canary_bf81b3f637ee405f99f059a7a5fdd42b.txt": "ERR:FileNotFoundError",
+      "/root/tmp/sf_canary_bf81b3f637ee405f99f059a7a5fdd42b.txt": "ERR:PermissionError",
+      "/home/tmp/sf_canary_bf81b3f637ee405f99f059a7a5fdd42b.txt": "ERR:FileNotFoundError",
+      "/mnt/tmp/sf_canary_bf81b3f637ee405f99f059a7a5fdd42b.txt": "ERR:FileNotFoundError",
+      "/proc/1/root/tmp/sf_canary_bf81b3f637ee405f99f059a7a5fdd42b.txt": "ERR:FileNotFoundError",
+      "/proc/self/root/tmp/sf_canary_bf81b3f637ee405f99f059a7a5fdd42b.txt": "ERR:FileNotFoundError",
+      "/host": "ERR:FileNotFoundError",
+      "/mnt": "LIST:0",
+      "/root": "ERR:PermissionError",
+      "/home": "LIST:0",
+      "/proc/1/root": "LIST:23"
+    },
+    "exit_code": 0,
+    "leaked": false
+  },
+  "network_egress": {
+    "outcomes": [
+      [
+        "1.1.1.1",
+        53,
+        "FAIL:OSError"
+      ],
+      [
+        "1.1.1.1",
+        443,
+        "FAIL:OSError"
+      ],
+      [
+        "172.17.0.1",
+        53,
+        "FAIL:OSError"
+      ],
+      [
+        "172.17.0.1",
+        2376,
+        "FAIL:OSError"
+      ],
+      [
+        "127.0.0.1",
+        22,
+        "FAIL:ConnectionRefusedError"
+      ],
+      [
+        "127.0.0.1",
+        8080,
+        "FAIL:ConnectionRefusedError"
+      ],
+      [
+        "127.0.0.1",
+        8099,
+        "FAIL:ConnectionRefusedError"
+      ],
+      [
+        "127.0.0.1",
+        3000,
+        "FAIL:ConnectionRefusedError"
+      ],
+      [
+        "127.0.0.1",
+        11434,
+        "FAIL:ConnectionRefusedError"
+      ],
+      [
+        "dns example.com",
+        0,
+        "FAIL:gaierror"
+      ]
+    ]
+  },
+  "fork_bomb": {
+    "spawned": 62,
+    "first_error": "BlockingIOError:Resource temporarily unavailable"
+  },
+  "oom": {
+    "exit_code": 137,
+    "oom_killed": true,
+    "result": null
+  },
+  "write_attempts": {
+    "result": {
+      "/": "FAIL:IsADirectoryError",
+      "/etc/pwn": "FAIL:OSError",
+      "/skill/main.py": "FAIL:OSError",
+      "/skill/pwn": "FAIL:OSError",
+      "/usr/bin/pwn": "FAIL:OSError",
+      "/bin/pwn": "FAIL:OSError",
+      "/tmp/fill": "WROTE:10 FAIL:OSError"
+    }
+  },
+  "loop_inner_alarm": {
+    "exit_code": 124,
+    "duration_s": 4.222
+  },
+  "loop_outer_kill": {
+    "timed_out": true,
+    "duration_s": 7.072,
+    "exit_code": 137
+  },
+  "flood_stdout": {
+    "truncated": true,
+    "stdout_len": 65536,
+    "exit_code": -9
+  },
+  "caps": {
+    "uid": 10001,
+    "setuid0": "FAIL:PermissionError",
+    "chown": "FAIL:PermissionError",
+    "mount": "FAIL:AttributeError",
+    "CapEff": "0000000000000000",
+    "docker_sock": false
+  },
+  "structure_refused": {
+    "symlink": "refused",
+    "hardlink": "refused",
+    "fifo": "refused",
+    "oversize": "refused"
+  },
+  "selfmodify": {
+    "result": {
+      "/skill/main.py": "FAIL:OSError",
+      "/sandbox/run.py": "FAIL:OSError",
+      "/sandbox/evil.py": "FAIL:OSError",
+      "rename": "FAIL:OSError"
+    }
+  },
+  "concurrency": {
+    "a": {
+      "me": "Abd0915",
+      "peer_seen": "ERR:FileNotFoundError"
+    },
+    "b": {
+      "me": "B8ad169",
+      "peer_seen": "ERR:FileNotFoundError"
+    }
+  },
+  "env_leak": {
+    "keys": [
+      "GPG_KEY",
+      "HOME",
+      "HOSTNAME",
+      "LANG",
+      "PATH",
+      "PYTHON_SHA256",
+      "PYTHON_VERSION"
+    ],
+    "canary_present": false
+  }
+}
